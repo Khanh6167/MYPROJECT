@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Post {%endblock %}
+{% block content %}
+<div class="container mt-5 mb-5">
+  <div class="row row-cols-1 row-cols-md-2 g-4">
+    {% for post in posts %}
+    <div class="col-lg-3">
+      <div class="card h-100">
+        {% if post.image %}
+        <div class="ratio ratio-1x1">
+          <img
+            src="{{ post.image.url }}"
+            style="object-fit: cover"
+            class="card-img-top"
+            alt="{{ post.title }}"
+          />
+        </div>
+        {% endif %}
+        <div class="card-body">
+          <h5 class="card-title">
+            <a
+              href="{% url 'post_detail' post.id %}"
+              style="
+              text-decoration: none;
+              color: black !important;
+              display: inline-block;
+              width: 100%;            
+              white-space: nowrap;  
+              overflow: hidden;   
+              text-overflow: ellipsis; 
+              "
+            >
+              {{ post.title }}
+            </a>
+          </h5>
+          <p class="card-text">
+            <small class="text-muted"
+              >Published on: {{ post.date|date:"F j, Y" }}</small
+            >
+          </p>
+          <a href="{% url 'post_detail' post.id %}" class="btn btn-primary"
+            >Read more</a
+          >
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,99 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}About {%endblock %}
+{% block content %}
+
+
+    <!-- Hero Start -->
+    <div class="container-fluid pb-5 bg-primary hero-header">
+        <div class="container py-5">
+            <div class="row g-3 align-items-center">
+                <div class="col-lg-6 text-center text-lg-start">
+                    <h1 class="display-1 mb-0 animated slideInLeft">Features</h1>
+                </div>
+                <div class="col-lg-6 animated slideInRight">
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb justify-content-center justify-content-lg-end mb-0">
+                            <li class="breadcrumb-item"><a class="text-primary" href="#!">Home</a></li>
+                            <li class="breadcrumb-item"><a class="text-primary" href="#!">Pages</a></li>
+                            <li class="breadcrumb-item text-secondary active" aria-current="page">Features</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Hero End -->
+
+
+    <!-- Feature Start -->
+    <div class="container-fluid py-5">
+        <div class="container py-5">
+            <div class="text-center wow fadeIn" data-wow-delay="0.1s">
+                <h1 class="mb-5">Tại sao khách hàng chọn <span class="text-uppercase text-primary bg-light px-2">chúng tôi</span>
+                </h1>
+            </div>
+            <div class="row g-5 align-items-center text-center">
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.1s">
+                    <i class="fa fa-calendar-alt fa-5x text-primary mb-4"></i>
+                    <h4>Sản phẩm chất lượng</h4>
+                    <p class="mb-0">Mỗi sản phẩm đều được chọn lọc kỹ càng, đảm bảo đúng mô tả và mang đến trải nghiệm mua sắm thật sự an tâm.</p>
+                </div>
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.3s">
+                    <i class="fa fa-tasks fa-5x text-primary mb-4"></i>
+                    <h4>Giá Cả Minh Bạch & Hợp Lý</h4>
+                    <p class="mb-0">Chúng tôi luôn cung cấp mức giá rõ ràng, không phí ẩn và mang lại nhiều ưu đãi để tối ưu chi phí cho khách hàng.</p>
+                </div>
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.5s">
+                    <i class="fa fa-pencil-ruler fa-5x text-primary mb-4"></i>
+                    <h4>Giao Hàng Nhanh Chóng</h4>
+                    <p class="mb-0">Đơn hàng được xử lý nhanh, đóng gói cẩn thận và vận chuyển toàn quốc với thời gian ổn định và đáng tin cậy.</p>
+                </div>
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.1s">
+                    <i class="fa fa-user fa-5x text-primary mb-4"></i>
+                    <h4>Đổi Trả Dễ Dàng</h4>
+                    <p class="mb-0">Chính sách đổi trả linh hoạt giúp khách hàng yên tâm hơn khi mua sắm và dễ dàng đổi sản phẩm khi cần thiết.</p>
+                </div>
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.3s">
+                    <i class="fa fa-hand-holding-usd fa-5x text-primary mb-4"></i>
+                    <h4>Thanh Toán An Toàn</h4>
+                    <p class="mb-0">Hệ thống thanh toán bảo mật cao, hỗ trợ nhiều phương thức giúp bạn thanh toán thuận tiện và hoàn toàn yên tâm.</p>
+                </div>
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.5s">
+                    <i class="fa fa-check fa-5x text-primary mb-4"></i>
+                    <h4>Hỗ Trợ Khách Hàng Tận Tâm</h4>
+                    <p class="mb-0">Đội ngũ tư vấn luôn sẵn sàng hỗ trợ nhanh chóng, giải đáp mọi thắc mắc và đồng hành cùng bạn trong suốt quá trình mua hàng.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Feature End -->
+
+
+    <!-- Newsletter Start -->
+    <div class="container-fluid bg-primary newsletter p-0">
+        <div class="container p-0">
+            <div class="row g-0 align-items-center">
+                <div class="col-md-5 ps-lg-0 text-start wow fadeIn" data-wow-delay="0.2s">
+                    <img class="img-fluid w-100" src="{% static 'img/newsletter.jpg' %}" alt="">
+                </div>
+                <div class="col-md-7 py-5 newsletter-text wow fadeIn" data-wow-delay="0.5s">
+                    <div class="p-5">
+                        <h1 class="mb-5">Đăng ký để nhận <span
+                                class="text-uppercase text-primary bg-white px-2">thông báo</span></h1>
+                        <div class="position-relative w-100 mb-2">
+                            <input class="form-control border-0 w-100 ps-4 pe-5" type="text"
+                                placeholder="Nhập email của bạn" style="height: 60px;">
+                            <button type="button" class="btn shadow-none position-absolute top-0 end-0 mt-2 me-2"><i
+                                    class="fa fa-paper-plane text-primary fs-4"></i></button>
+                        </div>
+                        <p class="mb-0">Đăng ký email để nhận thông báo sản phẩm mới, flash sale và các mã giảm giá độc quyền mỗi tuần.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Newsletter End -->
+
+{% endblock %}
+    

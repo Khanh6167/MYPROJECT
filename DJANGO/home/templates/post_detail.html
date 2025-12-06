@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Post detail {%endblock %}
+{% block content %}
+  <div class="container mt-5">
+    <h2>{{post.title}}</h2>
+    <div style="text-align: justify">{{ post.body|safe }}</div>
+    <a
+      class="
+        btn btn-primary mb-5
+      "
+      href="{% url 'post' %}"
+    >
+      Back to list
+    </a>
+  </div>
+{% endblock %}
